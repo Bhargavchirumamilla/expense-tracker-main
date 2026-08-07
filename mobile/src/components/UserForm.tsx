@@ -68,6 +68,26 @@ interface UserFormProps {
   loading: boolean;
 }
 
+interface AddressForm {
+  street: string;
+  city: string;
+  zipCode: string;
+}
+
+interface UserFormProps {
+  formData: UserCreate;
+  setFormData: (data: UserCreate) => void;
+  onSubmit: () => void;
+  onCancel?: () => void;
+  isEditing: boolean;
+  loading: boolean;
+
+  // Address form
+  addressForm: AddressForm;
+  setAddressForm: (data: AddressForm) => void;
+  onAddressSubmit: () => void;
+}
+
 /**
  * UserForm Component - Native Mobile Form
  *
