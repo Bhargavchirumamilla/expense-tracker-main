@@ -71,6 +71,8 @@ interface AddressForm {
   street: string;
   city: string;
   zipCode: string;
+  state: string;
+  
 }
 
 interface UserFormProps {
